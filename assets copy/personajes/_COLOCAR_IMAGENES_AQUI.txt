@@ -1,0 +1,10 @@
+Colocá aquí las 14 imágenes de portada (.jpg) con EXACTAMENTE estos nombres:
+
+  ichigo.jpg     rukia.jpg      renji.jpg      byakuya.jpg
+  toshiro.jpg    kenpachi.jpg   urahara.jpg    orihime.jpg
+  chad.jpg       uryu.jpg       grimmjow.jpg   ulquiorra.jpg
+  starrk.jpg     shinji.jpg
+
+Estos nombres deben coincidir con las claves del objeto IMAGENES en data/personajes.js.
+Si falta alguna, Metro no compila (los require() son estáticos). En ese caso, borrá
+su línea del seed y del mapa IMAGENES, o reemplazá imagenKey por imagenUrl.
